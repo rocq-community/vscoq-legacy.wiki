@@ -1,1 +1,1 @@
-Welcome to the vscoq-legacy wiki!
+Welcome to the VsCoq Legacy wiki!
